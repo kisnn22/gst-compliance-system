@@ -1,0 +1,163 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="?android:colorBackground"
+    android:fillViewport="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="20dp">
+
+        <!-- LOGO -->
+        <ImageView
+            android:layout_width="90dp"
+            android:layout_height="90dp"
+            android:src="@drawable/logo_app"
+            android:layout_gravity="center"
+            android:layout_marginBottom="20dp"/>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Smart GST Compliance"
+            android:textSize="22sp"
+            android:textStyle="bold"
+            android:textColor="#0D47A1"
+            android:layout_gravity="center"
+            android:layout_marginBottom="20dp"/>
+
+        <!-- CARD -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:background="?android:colorBackground"
+            android:padding="20dp"
+            android:elevation="6dp">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Sign Up"
+                android:textSize="20sp"
+                android:textStyle="bold"
+                android:textColor="@color/textPrimaryLight"
+                android:layout_gravity="center"
+                android:layout_marginBottom="20dp"/>
+
+            <!-- FULL NAME -->
+            <EditText
+                android:id="@+id/etName"
+                android:layout_width="match_parent"
+                android:layout_height="50dp"
+                android:hint="Full Name"
+                android:background="@drawable/bg_edittext"
+                android:textColor="@color/editTextText"
+                android:textColorHint="@color/editTextHint"
+                android:padding="12dp"
+                android:layout_marginBottom="12dp"/>
+
+            <!-- EMAIL -->
+            <EditText
+                android:id="@+id/etEmail"
+                android:layout_width="match_parent"
+                android:layout_height="50dp"
+                android:hint="Email Address"
+                android:inputType="textEmailAddress"
+                android:background="@drawable/bg_edittext"
+                android:textColor="@color/editTextText"
+                android:textColorHint="@color/editTextHint"
+                android:padding="12dp"
+                android:layout_marginBottom="12dp"/>
+
+            <!-- PASSWORD -->
+            <EditText
+                android:id="@+id/etPassword"
+                android:layout_width="match_parent"
+                android:layout_height="50dp"
+                android:hint="Password"
+                android:inputType="textPassword"
+                android:background="@drawable/bg_edittext"
+                android:textColor="@color/editTextText"
+                android:textColorHint="@color/editTextHint"
+                android:padding="12dp"
+                android:layout_marginBottom="12dp"/>
+
+            <!-- CONFIRM PASSWORD -->
+            <EditText
+                android:id="@+id/etConfirmPassword"
+                android:layout_width="match_parent"
+                android:layout_height="50dp"
+                android:hint="Confirm Password"
+                android:inputType="textPassword"
+                android:background="@drawable/bg_edittext"
+                android:textColor="@color/editTextText"
+                android:textColorHint="@color/editTextHint"
+                android:padding="12dp"
+                android:layout_marginBottom="16dp"/>
+
+            <!-- ROLE -->
+            <RadioGroup
+                android:id="@+id/radioRole"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:layout_gravity="center"
+                android:layout_marginBottom="20dp">
+
+                <RadioButton
+                    android:id="@+id/radioCustomer"
+                    android:text="Customer"
+                    android:textColor="@color/textPrimaryLight"
+                    android:layout_marginEnd="20dp"/>
+
+                <RadioButton
+                    android:id="@+id/radioShopkeeper"
+                    android:text="Shopkeeper"
+                    android:textColor="@color/textPrimaryLight"/>
+            </RadioGroup>
+
+            <!-- SIGN UP BUTTON (SAME STYLE EVERYWHERE) -->
+            <Button
+                android:id="@+id/btnRegister"
+                android:layout_width="match_parent"
+                android:layout_height="56dp"
+                android:text="SIGN UP"
+                android:textAllCaps="false"
+                android:textSize="16sp"
+                android:textColor="#FFFFFF"
+                android:background="@drawable/btn_primary"
+                android:backgroundTint="#1565C0"/>
+
+            <!-- LOGIN LINK -->
+            <TextView
+                android:id="@+id/txtLogin"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Already have an account? Login"
+                android:textColor="#3F8EFC"
+                android:textSize="14sp"
+                android:layout_gravity="center"
+                android:layout_marginTop="16dp"
+                android:clickable="true"
+                android:focusable="true"
+                android:padding="8dp"/>
+
+            <Button
+                android:id="@+id/btnBack"
+                android:layout_width="match_parent"
+                android:layout_height="56dp"
+                android:text="Back"
+                android:textAllCaps="false"
+                android:textSize="16sp"
+                android:textColor="#FFFFFF"
+                android:layout_marginTop="16dp"
+                android:background="@drawable/btn_primary"
+                android:backgroundTint="#607D8B"/>
+        </LinearLayout>
+
+    </LinearLayout>
+</ScrollView>

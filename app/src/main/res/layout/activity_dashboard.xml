@@ -1,0 +1,205 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#EEF5FF">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="16dp"
+        android:gravity="center_horizontal">
+
+        <!-- APP LOGO -->
+        <ImageView
+            android:layout_width="80dp"
+            android:layout_height="80dp"
+            android:src="@drawable/logo_app"
+            android:layout_marginBottom="12dp"/>
+
+        <!-- TITLE -->
+        <TextView
+            android:id="@+id/txtTitle"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Shopkeeper Dashboard"
+            android:textSize="22sp"
+            android:textStyle="bold"
+            android:textColor="#0D47A1"
+            android:layout_marginBottom="16dp"/>
+
+        <!-- SUMMARY -->
+        <TextView
+            android:id="@+id/tvTotalSales"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Total Sales: ₹0"
+            android:textSize="16sp"
+            android:textColor="#000000"/>
+
+        <TextView
+            android:id="@+id/tvTotalGST"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Total GST: ₹0"
+            android:textSize="16sp"
+            android:textColor="#000000"
+            android:layout_marginTop="4dp"/>
+
+        <TextView
+            android:id="@+id/tvTotalBills"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Total Bills: 0"
+            android:textSize="16sp"
+            android:textColor="#000000"
+            android:layout_marginTop="4dp"/>
+
+        <TextView
+            android:id="@+id/tvLastBill"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Last Bill Amount: ₹0"
+            android:textSize="16sp"
+            android:textColor="#000000"
+            android:layout_marginTop="4dp"/>
+
+        <!-- DAILY SALES -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Daily Sales"
+            android:textStyle="bold"
+            android:textSize="18sp"
+            android:textColor="#0D47A1"
+            android:layout_marginTop="20dp"/>
+
+        <com.github.mikephil.charting.charts.BarChart
+            android:id="@+id/barChartDaily"
+            android:layout_width="match_parent"
+            android:layout_height="250dp"
+            android:layout_marginTop="8dp"/>
+
+        <!-- MONTHLY SALES -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Monthly Sales Trend"
+            android:textStyle="bold"
+            android:textSize="18sp"
+            android:textColor="#0D47A1"
+            android:layout_marginTop="20dp"/>
+
+        <com.github.mikephil.charting.charts.LineChart
+            android:id="@+id/lineChartMonthly"
+            android:layout_width="match_parent"
+            android:layout_height="250dp"
+            android:layout_marginTop="8dp"/>
+
+        <!-- TODAY / MONTH -->
+        <TextView
+            android:id="@+id/tvTodaySales"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Today Sales: ₹0"
+            android:textSize="16sp"
+            android:textColor="#000000"
+            android:layout_marginTop="12dp"/>
+
+        <TextView
+            android:id="@+id/tvMonthSales"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="This Month Sales: ₹0"
+            android:textSize="16sp"
+            android:textColor="#000000"
+            android:layout_marginTop="4dp"/>
+
+        <!-- 🔥 LIVE GST STATUS (ADDED SAFE) -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Live GST Status"
+            android:textStyle="bold"
+            android:textSize="18sp"
+            android:textColor="#0D47A1"
+            android:layout_marginTop="20dp"/>
+
+        <TextView
+            android:id="@+id/textAlert"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Status: Waiting..."
+            android:textSize="16sp"
+            android:textColor="#000000"
+            android:layout_marginTop="6dp"/>
+
+        <TextView
+            android:id="@+id/textGST"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="GST: --"
+            android:textSize="16sp"
+            android:textColor="#000000"
+            android:layout_marginTop="4dp"/>
+
+
+        <!-- ACTION BUTTONS -->
+        <Button
+            android:id="@+id/btnCreateBill"
+            android:layout_width="match_parent"
+            android:layout_height="48dp"
+            android:text="Create Bill"
+            android:textColor="#FFFFFF"
+            android:background="@drawable/btn_primary"
+            android:layout_marginTop="12dp"/>
+
+        <Button
+            android:id="@+id/btnViewBills"
+            android:layout_width="match_parent"
+            android:layout_height="48dp"
+            android:text="View Bills"
+            android:textColor="#FFFFFF"
+            android:background="@drawable/btn_primary"
+            android:layout_marginTop="8dp"/>
+
+        <Button
+            android:id="@+id/btnMobileScan"
+            android:layout_width="match_parent"
+            android:layout_height="48dp"
+            android:text="Mobile Scan Mode"
+            android:textColor="#FFFFFF"
+            android:background="@drawable/btn_primary"
+            android:layout_marginTop="8dp"/>
+
+        <Button
+            android:id="@+id/btnReports"
+            android:layout_width="match_parent"
+            android:layout_height="48dp"
+            android:text="GST Reports"
+            android:textColor="#FFFFFF"
+            android:background="@drawable/btn_primary"
+            android:layout_marginTop="8dp"/>
+
+        <Button
+            android:id="@+id/btnIoTUpdates"
+            android:layout_width="match_parent"
+            android:layout_height="48dp"
+            android:text="Live IoT Updates"
+            android:textColor="#FFFFFF"
+            android:background="@drawable/btn_primary"
+            android:layout_marginTop="8dp"/>
+
+        <Button
+            android:id="@+id/btnLogout"
+            android:layout_width="match_parent"
+            android:layout_height="48dp"
+            android:text="Logout"
+            android:textColor="#FFFFFF"
+            android:background="@drawable/btn_primary"
+            android:layout_marginTop="16dp"/>
+
+
+    </LinearLayout>
+</ScrollView>

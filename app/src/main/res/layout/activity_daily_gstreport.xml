@@ -1,0 +1,93 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#EEF5FF">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:gravity="center_horizontal"
+        android:padding="24dp">
+
+        <!-- APP ICON -->
+        <ImageView
+            android:layout_width="70dp"
+            android:layout_height="70dp"
+            android:src="@drawable/logo_app"
+            android:layout_marginBottom="12dp" />
+
+        <!-- TITLE -->
+        <TextView
+            android:text="Daily GST Report"
+            android:textSize="20sp"
+            android:textStyle="bold"
+            android:textColor="#0D47A1"
+            android:layout_marginBottom="16dp"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"/>
+
+        <!-- DATE -->
+        <EditText
+            android:id="@+id/etDate"
+            android:hint="Select Date (dd-MM-yyyy)"
+            android:focusable="false"
+            android:background="@drawable/bg_edittext"
+            android:textColor="@color/editTextText"
+            android:textColorHint="@color/editTextHint"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"/>
+
+        <!-- DATA -->
+        <TextView
+            android:id="@+id/tvDailySales"
+            android:text="Daily Sales: ₹0"
+            android:textColor="#000000"
+            android:layout_marginTop="16dp"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"/>
+
+        <TextView
+            android:id="@+id/tvDailyGST"
+            android:text="Daily GST: ₹0"
+            android:textColor="#000000"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"/>
+
+        <TextView
+            android:id="@+id/tvCgst"
+            android:text="CGST: ₹0"
+            android:textColor="#000000"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"/>
+
+        <TextView
+            android:id="@+id/tvSgst"
+            android:text="SGST: ₹0"
+            android:textColor="#000000"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"/>
+
+        <!-- EXPORT BUTTON -->
+        <Button
+            android:id="@+id/btnExportDailyPdf"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Export Daily GST PDF"
+            android:textColor="#FFFFFF"
+            android:background="@drawable/btn_primary"
+            android:layout_marginTop="24dp"/>
+        <Button
+            android:id="@+id/btnBack"
+            android:layout_width="match_parent"
+            android:layout_height="48dp"
+            android:text="Back"
+            android:textAllCaps="false"
+            android:textSize="16sp"
+            android:textColor="#FFFFFF"
+            android:layout_marginTop="24dp"
+            android:layout_marginBottom="16dp"
+            android:background="@drawable/btn_primary"/>
+    </LinearLayout>
+</ScrollView>

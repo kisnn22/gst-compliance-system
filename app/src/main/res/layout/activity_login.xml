@@ -1,0 +1,113 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="?android:colorBackground">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:gravity="center_horizontal"
+        android:padding="24dp">
+
+        <!-- APP LOGO -->
+        <ImageView
+            android:layout_width="100dp"
+            android:layout_height="100dp"
+            android:src="@drawable/logo_app"
+            android:layout_marginBottom="16dp" />
+
+        <!-- TITLE -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Login"
+            android:textSize="22sp"
+            android:textStyle="bold"
+            android:textColor="#0D47A1"
+            android:layout_marginBottom="16dp" />
+
+        <!-- EMAIL -->
+        <EditText
+            android:id="@+id/etEmail"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Email Address"
+            android:background="@drawable/bg_edittext"
+            android:textColor="@color/editTextText"
+            android:textColorHint="@color/editTextHint"
+            android:inputType="textEmailAddress"
+            android:padding="12dp" />
+
+        <!-- PASSWORD -->
+        <EditText
+            android:id="@+id/etPassword"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Password"
+            android:background="@drawable/bg_edittext"
+            android:textColor="@color/editTextText"
+            android:textColorHint="@color/editTextHint"
+            android:inputType="textPassword"
+            android:padding="12dp"
+            android:layout_marginTop="12dp" />
+
+        <!-- ROLE SELECTION -->
+        <RadioGroup
+            android:id="@+id/rgRole"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:layout_marginTop="16dp">
+
+            <RadioButton
+                android:id="@+id/rbCustomer"
+                android:text="Customer"
+                android:textColor="@color/textPrimaryLight"
+                android:checked="true"/>
+
+            <RadioButton
+                android:id="@+id/rbShopkeeper"
+                android:text="Shopkeeper"
+                android:textColor="@color/textPrimaryLight"
+                android:layout_marginStart="16dp"/>
+
+            <RadioButton
+                android:id="@+id/rbInspector"
+                android:text="Inspector"
+                android:textColor="@color/textPrimaryLight"
+                android:layout_marginStart="16dp"/>
+        </RadioGroup>
+
+        <!-- LOGIN BUTTON (SAME STYLE AS OTHER PAGES) -->
+        <Button
+            android:id="@+id/btnLogin"
+            android:layout_width="match_parent"
+            android:layout_height="56dp"
+            android:text="LOGIN"
+            android:textColor="#FFFFFF"
+            android:background="@drawable/btn_primary"
+            android:backgroundTint="#1565C0"
+            android:layout_marginTop="24dp" />
+
+        <!-- FORGOT -->
+        <TextView
+            android:id="@+id/tvForgotPassword"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Forgot Password?"
+            android:textColor="#1565C0"
+            android:layout_marginTop="12dp"/>
+
+        <!-- REGISTER -->
+        <TextView
+            android:id="@+id/tvRegister"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="New user? Register"
+            android:textColor="#1565C0"
+            android:layout_marginTop="8dp"/>
+
+    </LinearLayout>
+</ScrollView>

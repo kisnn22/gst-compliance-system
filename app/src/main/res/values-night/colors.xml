@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <!-- Background -->
+    <color name="colorBackground">#121212</color>
+
+    <!-- Text -->
+    <color name="textPrimaryLight">#FFFFFF</color>
+    <color name="textSecondaryLight">#CCCCCC</color>
+    <color name="editTextText">#FFFFFF</color>
+    <color name="editTextHint">#BBBBBB</color>
+
+    <!-- Buttons stay same -->
+    <color name="colorPrimary">#1976D2</color>
+    <color name="colorPrimaryDark">#0D47A1</color>
+
+</resources>

@@ -1,0 +1,176 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="?android:colorBackground">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="20dp">
+
+        <!-- LOGO -->
+        <ImageView
+            android:layout_width="70dp"
+            android:layout_height="70dp"
+            android:src="@drawable/logo_app"
+            android:layout_gravity="center"
+            android:layout_marginBottom="16dp"/>
+
+        <!-- CUSTOMER NAME -->
+        <EditText
+            android:id="@+id/etCustomer"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Customer Name"
+            android:background="@drawable/bg_edittext"
+            android:textColor="@color/editTextText"
+            android:textColorHint="@color/editTextHint"
+            android:padding="12dp"
+            android:layout_marginBottom="12dp"/>
+
+        <!-- PRODUCT -->
+        <EditText
+            android:id="@+id/etProduct"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Product Name"
+            android:background="@drawable/bg_edittext"
+            android:textColor="@color/editTextText"
+            android:textColorHint="@color/editTextHint"
+            android:padding="12dp"
+            android:layout_marginBottom="12dp"/>
+
+        <!-- PRICE -->
+        <EditText
+            android:id="@+id/etPrice"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Price"
+            android:inputType="numberDecimal"
+            android:background="@drawable/bg_edittext"
+            android:textColor="@color/editTextText"
+            android:textColorHint="@color/editTextHint"
+            android:padding="12dp"
+            android:layout_marginBottom="12dp"/>
+
+        <!-- QTY + UNIT -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:layout_marginBottom="12dp">
+
+            <EditText
+                android:id="@+id/etQuantity"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:hint="Quantity"
+                android:inputType="numberDecimal"
+                android:background="@drawable/bg_edittext"
+                android:textColor="@color/editTextText"
+                android:textColorHint="@color/editTextHint"
+                android:padding="12dp"/>
+
+            <Spinner
+                android:id="@+id/spinnerUnit"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="8dp"/>
+        </LinearLayout>
+
+        <!-- GST -->
+        <Spinner
+            android:id="@+id/spinnerGst"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:textColor="@color/textPrimaryLight"
+            android:layout_marginBottom="12dp"/>
+
+        <!-- CALCULATE -->
+        <Button
+            android:id="@+id/btnCalculate"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Calculate Bill"
+            android:textColor="#FFFFFF"
+            android:textSize="16sp"
+            android:background="@drawable/btn_primary"
+            android:layout_marginTop="16dp"/>
+
+        <!-- ITEMS -->
+        <androidx.recyclerview.widget.RecyclerView
+            android:id="@+id/recyclerItems"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="12dp"/>
+
+        <!-- TOTALS -->
+        <TextView
+            android:id="@+id/tvGst"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="GST: ₹0.00"
+            android:textColor="@color/textPrimaryLight"
+            android:layout_marginBottom="4dp"/>
+
+        <TextView
+            android:id="@+id/tvCgst"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="CGST: ₹0.00"
+            android:textColor="@color/textPrimaryLight"
+            android:layout_marginBottom="4dp"/>
+
+        <TextView
+            android:id="@+id/tvSgst"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="SGST: ₹0.00"
+            android:textColor="@color/textPrimaryLight"
+            android:layout_marginBottom="8dp"/>
+
+        <TextView
+            android:id="@+id/tvFinal"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Final Amount: ₹0.00"
+            android:textColor="@color/textPrimaryLight"
+            android:textStyle="bold"
+            android:textSize="16sp"
+            android:layout_marginBottom="16dp"/>
+
+        <!-- ACTIONS -->
+        <Button
+            android:id="@+id/btnSave"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Add Item"
+            android:textColor="#FFFFFF"
+            android:background="@drawable/btn_primary"
+            android:layout_marginTop="8dp"/>
+
+        <Button
+            android:id="@+id/btnViewPdf"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="View GST Report"
+            android:textColor="#FFFFFF"
+            android:background="@drawable/btn_primary"
+            android:layout_marginTop="8dp"/>
+        <Button
+            android:id="@+id/btnBack"
+            android:layout_width="match_parent"
+            android:layout_height="48dp"
+            android:text="Back"
+            android:textAllCaps="false"
+            android:textSize="16sp"
+            android:textColor="#FFFFFF"
+            android:layout_marginTop="24dp"
+            android:layout_marginBottom="16dp"
+            android:background="@drawable/btn_primary"/>
+
+    </LinearLayout>
+</ScrollView>

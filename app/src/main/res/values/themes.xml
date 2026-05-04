@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <style name="Theme.SmartGSTCompliance" parent="Theme.Material3.DayNight.NoActionBar">
+
+        <!-- PRIMARY TEXT -->
+        <item name="android:textColorPrimary">#000000</item>
+        <item name="android:textColorSecondary">#444444</item>
+
+        <!-- EDITTEXT -->
+        <item name="android:editTextColor">#000000</item>
+
+        <!-- MATERIAL BUTTON TEXT -->
+        <item name="colorOnPrimary">#FFFFFF</item>
+        <item name="colorPrimary">#1976D2</item>
+
+    </style>
+
+</resources>
